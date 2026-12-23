@@ -1,0 +1,6 @@
+{
+  "name": "RK Digital Learning",
+  "description": "Multilingual digital learning platform for Classes 1 to 7 in rural government schools across India with offline PWA access, interactive quizzes, games, video lessons, and teacher resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

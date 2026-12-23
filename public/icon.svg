@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#0F766E" />
+  <circle cx="256" cy="256" r="176" fill="#115E59" />
+  <!-- Open book emblem -->
+  <path d="M132 198 C178 178 224 186 256 212 C288 186 334 178 380 198 L380 342 C334 322 288 330 256 356 C224 330 178 322 132 342 Z" fill="#FFFFFF" />
+  <path d="M256 212 L256 356" stroke="#0F766E" stroke-width="10" stroke-linecap="round" />
+  <!-- Marigold rising sun above book -->
+  <circle cx="256" cy="148" r="34" fill="#F59E0B" />
+  <path d="M256 96 L256 76 M212 114 L198 100 M300 114 L314 100" stroke="#FCD34D" stroke-width="10" stroke-linecap="round" />
+  <!-- Clean page lines -->
+  <path d="M160 242 C188 232 214 236 232 248 M160 282 C188 272 214 276 232 288" stroke="#0F766E" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.65" />
+  <path d="M352 242 C324 232 298 236 280 248 M352 282 C324 272 298 276 280 288" stroke="#0F766E" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.65" />
+</svg>
